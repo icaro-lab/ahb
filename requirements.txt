@@ -4,4 +4,4 @@ openai>=1.50.0
 pandas>=2.0
 pyarrow>=16.0
 pydantic>=2.0
-tqdm>=4.66
+tqdm>=4.70.1
